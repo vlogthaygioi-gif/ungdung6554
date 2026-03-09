@@ -1,0 +1,7 @@
+{
+  "name": "Hành trình Ngàn Năm Bắc Thuộc",
+  "description": "Ứng dụng học tập tương tác về thời kỳ Bắc thuộc (179 TCN - 938) dành cho học sinh lớp 5, theo bộ sách Kết nối tri thức với cuộc sống.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
